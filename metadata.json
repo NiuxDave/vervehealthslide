@@ -1,0 +1,8 @@
+{
+  "name": "V-HAN: Verve Health Access Network",
+  "description": "An interactive OPay-inspired pitch deck for V-HAN, a fintech-driven healthcare access solution for rural Africa.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
